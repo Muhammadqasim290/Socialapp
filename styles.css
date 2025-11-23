@@ -1,0 +1,263 @@
+:root{
+  --bg:#0b1020;
+  --card:#0f1a2b;
+  --muted:#9aa6c1;
+  --accent:#7c5cff;
+  --accent-2:#56d0ff;
+  --radius:14px;
+}
+
+/* GLOBAL RESET */
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body{
+  margin:0;
+  background: linear-gradient(180deg,#061025 0%, #07132a 50%, #0b1020 100%);
+  color:#e6eef9;
+  font-family: Inter, sans-serif;
+  min-height:100vh;
+}
+
+/* INPUT / TEXTAREA FIX = WHITE TEXT */
+input, textarea, select {
+  color: #fff !important;
+  caret-color: #fff !important;
+  background: transparent !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+  padding: 10px;
+  border-radius: 10px;
+  outline: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9aa6c1 !important;
+}
+
+/* NAVBAR / TOPBAR */
+.topbar{
+  width:100%;
+  padding:14px 0;
+  backdrop-filter: blur(5px);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.container{
+  width:95%;
+  max-width:1200px;
+  margin:0 auto;
+}
+
+.topbar-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.brand{
+  margin:0;
+  color:white;
+}
+
+.brand.small{
+  font-size:20px;
+}
+
+.welcome{
+  font-size:12px;
+  color:var(--muted);
+}
+
+.right-controls{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+/* SEARCH BOX */
+.search{
+  width:200px;
+}
+
+/* SELECT */
+.select{
+  padding:8px;
+}
+
+/* BUTTONS */
+.btn{
+  padding:10px 12px;
+  border-radius:10px;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.btn.primary{
+  background: linear-gradient(90deg,var(--accent),var(--accent-2));
+  color:#081226;
+  box-shadow:0 2px 20px rgba(92,58,255,0.25);
+}
+
+.btn.ghost{
+  background:transparent;
+  color:var(--accent-2);
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+/* GRID LAYOUT */
+.grid{
+  padding-top:30px;
+  display:grid;
+  grid-template-columns:300px 1fr;
+  gap:20px;
+}
+
+@media(max-width:900px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+}
+
+/* CARD STYLE */
+.card{
+  background: rgba(255,255,255,0.02);
+  padding:20px;
+  border-radius:var(--radius);
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(3px);
+}
+
+/* AUTH PAGES */
+.auth-page{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.auth-card{
+  width:100%;
+  max-width:400px;
+  text-align:center;
+}
+
+.auth-form input{
+  width:100%;
+  margin-top:10px;
+}
+
+/* CREATE POST */
+.create-post textarea{
+  width:100%;
+  resize:vertical;
+}
+
+.create-post input{
+  margin-top:10px;
+}
+
+/* FEED */
+.feed{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.post{
+  padding:18px;
+  border-radius:14px;
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(255,255,255,0.12);
+}
+
+.post .meta{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:8px;
+}
+
+.post .author{
+  font-weight:700;
+}
+
+.post .time{
+  color:var(--muted);
+  font-size:12px;
+}
+
+.post img{
+  max-width:100%;
+  margin-top:10px;
+  border-radius:10px;
+}
+
+/* ---------- BIGGER LIKE BUTTON (NEW) ---------- */
+
+.icon-btn {
+  padding: 14px 18px;   
+  font-size: 20px;       
+  font-weight: 600;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  color: white;
+  transition: 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: scale(1.06);
+}
+
+.icon-btn .count {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* CONTROL BUTTONS */
+.controls{
+  margin-top:12px;
+  display:flex;
+  gap:12px;
+}
+
+/* EMPTY STATE */
+#emptyState{
+  padding:40px;
+  text-align:center;
+  color:var(--muted);
+}
+
+/* MODAL */
+.modal{
+  position:fixed;
+  inset:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:rgba(0,0,0,0.5);
+  z-index:50;
+}
+
+.modal.hidden{
+  display:none;
+}
+
+.modal-card{
+  width:95%;
+  max-width:500px;
+  background:rgba(255,255,255,0.06);
+  padding:20px;
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,0.15);
+}
+

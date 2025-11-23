@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LinkVerse — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="night">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-left">
+        <h2 class="brand small">LinkVerse</h2>
+        <span class="welcome" id="welcomeName">Welcome</span>
+      </div>
+
+      <nav class="right-controls">
+        <input id="searchInput" class="search" placeholder="Search posts..." />
+        <select id="sortSelect" class="select">
+          <option value="latest">Latest First</option>
+          <option value="oldest">Oldest First</option>
+          <option value="mostliked">Most Liked</option>
+        </select>
+
+        <button id="logoutBtn" class="btn ghost">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container grid">
+    <aside class="sidebar card">
+      <h3>New Post</h3>
+      <form id="createPostForm" class="create-post">
+        <textarea id="postText" rows="4" placeholder="Share something with the night..." required></textarea>
+        <input id="postImage" type="url" placeholder="Image URL (optional)">
+        <div class="row gap">
+          <button class="btn primary" type="submit">Post</button>
+          <button class="btn ghost" id="clearAllBtn" type="button">Clear All Posts</button>
+        </div>
+      </form>
+
+      <div class="filters small muted">
+        <h4>Extras</h4>
+        <button id="darkToggle" class="btn ghost">Toggle Theme</button>
+      </div>
+    </aside>
+
+    <section id="feed" class="feed column">
+      <!-- posts will be inserted here -->
+      <div id="emptyState" class="card muted center">No posts yet — be the first to post!</div>
+    </section>
+  </main>
+
+  <!-- edit modal (simple) -->
+  <div id="editModal" class="modal hidden">
+    <div class="modal-card">
+      <h3>Edit Post</h3>
+      <textarea id="editText" rows="4"></textarea>
+      <input id="editImage" type="url" placeholder="Image URL (optional)">
+      <div class="row gap">
+        <button id="saveEdit" class="btn primary">Save</button>
+        <button id="cancelEdit" class="btn ghost">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

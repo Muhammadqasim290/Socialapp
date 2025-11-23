@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LinkVerse — Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="night">
+  <main class="auth-page">
+    <div class="card auth-card">
+      <h1 class="brand">LinkVerse</h1>
+      <p class="lead">Welcome back — continue exploring the night.</p>
+
+      <form id="loginForm" class="auth-form">
+        <label>
+          <span>Email</span>
+          <input type="email" id="loginEmail" required placeholder="you@example.com">
+        </label>
+
+        <label>
+          <span>Password</span>
+          <input type="password" id="loginPassword" required placeholder="your password">
+        </label>
+
+        <button type="submit" class="btn primary">Login</button>
+      </form>
+
+      <p class="muted">New here? <a href="signup.html">Create account</a></p>
+      <footer class="small">Front-end only • localStorage used</footer>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    // If logged in, go to home
+    if (localStorage.getItem('lv_currentUser')) {
+      location.href = 'index.html';
+    }
+  </script>
+</body>
+</html>

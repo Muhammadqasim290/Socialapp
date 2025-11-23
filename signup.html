@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LinkVerse — Signup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="night">
+  <main class="auth-page">
+    <div class="card auth-card">
+      <h1 class="brand">LinkVerse</h1>
+      <p class="lead">Join the night—share small moments, direct from your browser ✨</p>
+
+      <form id="signupForm" class="auth-form">
+        <label>
+          <span>Name</span>
+          <input type="text" id="signupName" required placeholder="e.g. Sara Khan">
+        </label>
+
+        <label>
+          <span>Email</span>
+          <input type="email" id="signupEmail" required placeholder="you@example.com">
+        </label>
+
+        <label>
+          <span>Password</span>
+          <input type="password" id="signupPassword" required placeholder="min 6 chars">
+        </label>
+
+        <button type="submit" class="btn primary">Create account</button>
+      </form>
+
+      <p class="muted">Already registered? <a href="login.html">Login here</a></p>
+      <footer class="small"</footer>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    // Redirect to home if already logged in
+    if (localStorage.getItem('lv_currentUser')) {
+      // user already logged in — go to home
+      location.href = 'index.html';
+    }
+  </script>
+</body>
+</html>
